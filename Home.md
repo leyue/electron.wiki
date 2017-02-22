@@ -5,3 +5,5 @@
 ### 最终使用 webpack进行打包 这样你可以提前体验ECS7的各种特性(async/await...)
 ### 作者也是新手 欢迎指导和交流
 
+![软件主页面图片](https://github.com/leyue/electron/blob/master/dist/over-view/HOME.PNG?raw=true)
+
