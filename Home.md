@@ -1,4 +1,4 @@
-# 这是一个使用了最新web前段框架，具备本地文件/数据库(sqlite3)的工具集. 通过这个开源项目，你可以学习到如何搭建一个webapp的开发环境。
+# 这是一个使用了最新webapp框架，具备本地文件/数据库(sqlite3)的工具集. 通过这个开源项目，你可以学习到如何搭建一个webapp的开发环境。
 
 ### 浏览器框架 electron 
 ### 前端框架 VUE2 VUEX vue-router vue-resource 
