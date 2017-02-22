@@ -6,4 +6,6 @@
 ### 作者也是新手 欢迎指导和交流
 
 ![软件主页面图片](https://github.com/leyue/electron/blob/master/dist/over-view/HOME.PNG?raw=true)
+![数据库查询页面](https://github.com/leyue/electron/blob/master/dist/over-view/chart.PNG?raw=true)
+![本地文本解析页面](https://github.com/leyue/electron/blob/master/dist/over-view/FullScan.PNG?raw=true)
 
